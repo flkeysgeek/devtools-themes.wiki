@@ -13,6 +13,7 @@ The Developer Tools front-end can attach to a remotely running Chrome instance f
 > first browse to desired page start debugger
 
 Then you can start a separate client Chrome instance, using a distinct user profile:
+
 `chrome.exe --user-data-dir=<some directory>`
 
 > some directory can be empty -- acts as if 1st time run
