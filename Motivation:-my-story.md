@@ -1,5 +1,3 @@
-## Purpose - Why ##
-
 - Initially unhappy with lack of contrast for CSS selectors in devtools style panel
 - Enabled devtools Dark theme which solved the selector issue
 - My first Dark experience -- now hooked
