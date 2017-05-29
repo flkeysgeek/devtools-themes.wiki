@@ -1,4 +1,4 @@
-tweaks Zero Dark Matrix theme AND explains how modify any devtools theme and/or css.
+# What Happened
 
 - Initially unhappy with lack of contrast for CSS selectors in devtools style panel
 - Enabled devtools Dark theme which solved the selector issue
