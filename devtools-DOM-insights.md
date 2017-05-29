@@ -1,9 +1,9 @@
-## Developer Tools for devtools of canary in host mode 
+## Developer Tools of canary in host mode devtools 
 Displayed as tab by canary running as CLIENT: http://localhost:9222/
 
 **Inspectable pages: chrome-devtools://devtools/bundled/inspector.html**
-contains:
-- injected css styles as 2nd style sheet
+
+- contains: injected css styles as 2nd style sheet
 - think remaining stylesheet from css files under (no domain) default css 
 with overrides from bundled/*.theme (when dark theme selected)
 
